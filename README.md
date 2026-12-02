@@ -40,4 +40,10 @@ in used tow system layout element
 and make content in center scrren in designer desktop -
 
 
+## live sit & author & link frontend mentor
+
+- **live site url :**[https://abdelkhalqelhafidi.github.io/columns-card-preview-component/](https://abdelkhalqelhafidi.github.io/columns-card-preview-component/)
+- **author:** abdelkhalek elhafidi
+-frontend mentor [https://www.frontendmentor.io/profile/abdelkhalqelhafidi](https://www.frontendmentor.io/profile/abdelkhalqelhafidi)
+
 
